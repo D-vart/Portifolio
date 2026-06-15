@@ -1,78 +1,82 @@
-# 💼 Portfólio - D-vart
+# Portfólio | Valter Dias
 
-## 👨‍💻 Sobre Mim
+Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e formas de contato.
 
-Desenvolvedor Full Stack apaixonado por criar soluções robustas e seguras. Com foco em desenvolvimento web moderno e práticas de cibersegurança, busco constantemente aprimorar minhas habilidades para entregar projetos de alta qualidade e performance.
+O projeto foi construído com tecnologias web fundamentais, com foco em responsividade, acessibilidade e organização do código.
 
-## 🎯 Objetivos Profissionais
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
-- Desenvolver aplicações Full Stack escaláveis e seguras
-- Implementar melhores práticas de segurança no desenvolvimento
-- Contribuir com a comunidade open source
-- Expandir conhecimentos em arquitetura de software e DevSecOps
+## Sobre o projeto
 
-## 🚀 Habilidades Técnicas
+Este portfólio reúne informações sobre minha trajetória como desenvolvedor, minhas principais habilidades e alguns projetos desenvolvidos durante meus estudos.
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+A interface utiliza um tema escuro, cards de projetos, menu responsivo e navegação acessível para diferentes tamanhos de tela.
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+## Funcionalidades
 
-### Banco de Dados
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+- Layout responsivo para desktop e dispositivos móveis
+- Menu de navegação mobile
+- Seções de apresentação, habilidades, projetos e contato
+- Cards com prévias interativas dos projetos
+- Destaque automático da seção atual no menu
+- Navegação por teclado e suporte a movimento reduzido
+- Ano do rodapé atualizado com JavaScript
 
-### Cibersegurança & DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Tecnologias utilizadas
 
-## 📂 Projetos em Destaque
+- **HTML5:** estrutura e semântica das páginas
+- **CSS3:** layout, responsividade e animações
+- **JavaScript:** menu mobile e interações da interface
+- **Font Awesome:** ícones da interface
+- **Google Fonts:** fonte Poppins
 
-### 🔐 [FastTrackAcademy](https://github.com/D-vart/FastTrackAcademy)
-Plataforma educacional com foco em segurança e experiência do usuário
+## Estrutura
 
-### 🌲 [Floresta](https://github.com/D-vart/Floresta)
-Projeto ambiental com interface moderna e responsiva
+```text
+Portifolio/
+├── CSS/
+│   └── style.css
+├── img/
+│   └── Eu.jpg
+├── js/
+│   └── script.js
+├── index.html
+├── projetos.html
+└── README.md
+```
 
-### 🎨 [LandingPage01](https://github.com/D-vart/LandingPage01)
-Landing page moderna com design responsivo e animações
+## Como executar
 
-### 🔑 [Login00](https://github.com/D-vart/Login00)
-Sistema de autenticação seguro com melhores práticas
+1. Baixe ou clone este repositório:
 
-## 📊 Estatísticas GitHub
+```bash
+git clone https://github.com/D-vart/Portifolio.git
+```
 
-![D-vart's GitHub stats](https://github-readme-stats.vercel.app/api?username=D-vart&show_icons=true&theme=dark)
+2. Abra a pasta do projeto.
+3. Abra o arquivo `index.html` no navegador.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=D-vart&layout=compact&theme=dark)
+O projeto não requer instalação de dependências.
 
-## 🔗 Conecte-se Comigo
+## Projetos apresentados
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/D-vart)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-perfil)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
+- [Calculadora](https://d-vart.github.io/Calculadora/)
+- [Landing Page](https://d-vart.github.io/LandingPage01/)
+- [Login Responsivo](https://d-vart.github.io/Login00/)
+- [FastTrack Academy](https://d-vart.github.io/FastTrackAcademy/)
 
-## 💡 Áreas de Interesse
+## Aprendizados
 
-- 🔐 Segurança da Informação
-- 🌐 Desenvolvimento Web Full Stack
-- 🛡️ Ethical Hacking & Pentest
-- ⚡ Performance e Otimização
-- 🏗️ Arquitetura de Software
-- 📱 Desenvolvimento Mobile
+Durante o desenvolvimento, pratiquei organização de arquivos, HTML semântico, responsividade com CSS, manipulação do DOM e melhorias básicas de acessibilidade.
 
-## 📈 Objetivo de Carreira
+## Contato
 
-Busco oportunidades desafiadoras que me permitam aplicar e expandir minhas habilidades em desenvolvimento Full Stack e Cibersegurança, contribuindo para projetos inovadores que façam a diferença no mundo digital.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-vart)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/valter-dias)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:valterantoniodias.jr@gmail.com)
 
 ---
 
-⭐ **Fique à vontade para explorar meus repositórios e entrar em contato!**
+Desenvolvido por **Valter Dias**.

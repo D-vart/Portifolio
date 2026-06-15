@@ -1,53 +1,52 @@
-// Smooth scrolling for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
+const navigation = document.querySelector('.navegacao');
+const navLinks = document.querySelectorAll('.navegacao a');
+const sections = document.querySelectorAll('section[id]');
+const currentYear = document.querySelector('#ano-atual');
+
+if (navigation) {
+    navigation.id = 'navegacao-principal';
+
+    const menuToggle = document.createElement('button');
+    menuToggle.className = 'menu-toggle';
+    menuToggle.type = 'button';
+    menuToggle.innerHTML = '&#9776;';
+    menuToggle.setAttribute('aria-label', 'Abrir menu');
+    menuToggle.setAttribute('aria-controls', navigation.id);
+    menuToggle.setAttribute('aria-expanded', 'false');
+    document.body.prepend(menuToggle);
+
+    menuToggle.addEventListener('click', () => {
+        const menuIsOpen = document.body.classList.toggle('menu-open');
+        menuToggle.setAttribute('aria-expanded', String(menuIsOpen));
+        menuToggle.setAttribute('aria-label', menuIsOpen ? 'Fechar menu' : 'Abrir menu');
+    });
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            document.body.classList.remove('menu-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
         });
     });
-});
+}
 
-// Mobile menu toggle
-const menuToggle = document.createElement('button');
-menuToggle.classList.add('menu-toggle');
-menuToggle.innerHTML = '☰';
-document.body.prepend(menuToggle);
+function updateActiveLink() {
+    let currentSection = '';
 
-menuToggle.addEventListener('click', () => {
-    document.body.classList.toggle('menu-open');
-});
-
-// Add active class to current section
-const sections = document.querySelectorAll('section');
-const navLinks = document.querySelectorAll('nav a');
-
-window.addEventListener('scroll', () => {
-    let current = '';
-    
     sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (pageYOffset >= sectionTop - sectionHeight / 3) {
-            current = section.getAttribute('id');
+        if (window.scrollY >= section.offsetTop - 180) {
+            currentSection = section.id;
         }
     });
 
     navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href').includes(current)) {
-            link.classList.add('active');
-        }
+        link.classList.toggle('active', link.hash === `#${currentSection}`);
     });
-});
+}
 
-const projectCards = document.querySelectorAll('.cartao-projeto');
+window.addEventListener('scroll', updateActiveLink);
+updateActiveLink();
 
-projectCards.forEach(card => {
-    card.addEventListener('mouseenter', () => {
-        card.style.transform = 'translateY(-5px)';
-    });
-    card.addEventListener('mouseleave', () => {
-        card.style.transform = 'translateY(0)';
-    });
-});
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
