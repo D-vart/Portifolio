@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Calculadora Responsiva",
+    "description": "Calculadora funcional desenvolvida com JavaScript puro, demonstrando lógica de programação e design responsivo.",
+    "url": "https://d-vart.github.io/Calculadora/",
+    "preview": "https://d-vart.github.io/Calculadora/",
+    "technologies": ["JavaScript", "HTML5", "CSS3"]
+  },
+  {
+    "title": "Sistema de Login Responsivo",
+    "description": "Interface de login moderna e responsiva, criada para praticar formulários, validação de campos e design acessível.",
+    "url": "https://d-vart.github.io/Login00/",
+    "preview": "https://d-vart.github.io/Login00/",
+    "technologies": ["HTML5", "CSS3", "Segurança"]
+  },
+   {
+    "title": "Landing Page | 01 ",
+    "description": "Este projeto consiste em uma landing page simples, moderna e responsiva, desenvolvida para demonstrar boas práticas de estruturação e estilização web.",
+    "url": "https://d-vart.github.io/LandingPage01/",
+    "preview": "https://d-vart.github.io/LandingPage01/",
+    "technologies": ["HTML", "CSS3"]
+  },
+  {
+    "title": "Landing Page | 02 ",
+    "description": "Este projeto consiste em uma landing page simples, moderna e responsiva, desenvolvida para demonstrar boas práticas de estruturação e estilização web.",
+    "url": "https://d-vart.github.io/LandingPage02/",
+    "preview": "https://d-vart.github.io/LandingPage02/",
+    "technologies": ["HTML", "CSS3"]
+  }
+]

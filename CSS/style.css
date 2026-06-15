@@ -140,3 +140,93 @@ h2 { margin-top:0; font-size:1.8rem; color: var(--primaria); display:flex; gap:1
   html { scroll-behavior:auto; }
   *, *::before, *::after { transition-duration:.01ms !important; }
 }
+
+.editor-page .editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+}
+
+.editor-page .project-editor-form,
+.editor-page .editor-output-panel {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.editor-page .project-editor-form label {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: var(--letras-destacadas);
+}
+
+.editor-page .project-editor-form input,
+.editor-page .project-editor-form textarea {
+  width: 100%;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 12px;
+  background: #111418;
+  color: var(--letras);
+}
+
+.editor-page .editor-output {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.editor-page .editor-output textarea {
+  width: 100%;
+  min-height: 320px;
+  resize: vertical;
+  border-radius: 12px;
+  border: 1px solid var(--borda);
+  background: #101316;
+  color: var(--letras);
+  padding: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.editor-page .editor-project-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.editor-page .editor-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.editor-page .editor-form-actions .link-projeto {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  background: var(--primaria);
+  color: #111;
+  border-radius: 12px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.editor-page .editor-form-actions .link-projeto:hover {
+  filter: brightness(.95);
+}
+
+.editor-page .editor-notice {
+  margin-top: 16px;
+  color: var(--letras-destacadas);
+}
+
+@media (max-width: 900px) {
+  .editor-page .editor-grid {
+    grid-template-columns: 1fr;
+  }
+}
