@@ -26,5 +26,12 @@
     "url": "https://d-vart.github.io/LandingPage02/",
     "preview": "https://d-vart.github.io/LandingPage02/",
     "technologies": ["HTML", "CSS3"]
+  },
+  {
+    "title": "FastTrack Academy",
+    "description": "Plataforma educacional responsiva com interface moderna, desenvolvida para demonstrar integração de múltiplas seções e boas práticas de UX/UI.",
+    "url": "https://d-vart.github.io/FastTrackAcademy/",
+    "preview": "https://d-vart.github.io/FastTrackAcademy/",
+    "technologies": ["HTML5", "CSS3", "JavaScript"]
   }
 ]

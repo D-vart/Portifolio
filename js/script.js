@@ -63,11 +63,17 @@ const techIconMap = {
     'Secure Coding': 'fas fa-code'
 };
 
-function renderProjects(projectData) {
+function renderProjects(projectData, limit = null) {
     const projectsContainer = document.querySelector('.grade-projetos');
     if (!projectsContainer) return;
 
-    const projectCards = projectData.map(project => {
+    // Se tiver limite, pega apenas os últimos projetos (reverse order)
+    let displayData = projectData;
+    if (limit && limit > 0) {
+        displayData = projectData.slice(-limit);
+    }
+
+    const projectCards = displayData.map(project => {
         const badges = project.technologies.map(tech => {
             const iconClass = techIconMap[tech] || 'fas fa-code';
             return `<span class="tech-badge"><i class="${iconClass}"></i> ${tech}</span>`;
@@ -104,7 +110,12 @@ async function loadProjects() {
         }
 
         const projectData = await response.json();
-        renderProjects(projectData);
+        
+        // Detecta se está na página completa de projetos (projetos.html)
+        const isProjectsPage = window.location.pathname.includes('projetos.html');
+        const limit = isProjectsPage ? null : 5; // null = todos os projetos, 5 = apenas os 5 últimos
+        
+        renderProjects(projectData, limit);
     } catch (error) {
         console.error(error);
     }
@@ -189,5 +200,9 @@ async function loadProjectsEditor() {
 if (document.querySelector('.editor-page')) {
     window.addEventListener('DOMContentLoaded', loadProjectsEditor);
 } else {
-    loadProjects();
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', loadProjects);
+    } else {
+        loadProjects();
+    }
 }
