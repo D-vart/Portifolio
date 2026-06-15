@@ -26,5 +26,26 @@
     "url": "https://d-vart.github.io/LandingPage02/",
     "preview": "https://d-vart.github.io/LandingPage02/",
     "technologies": ["HTML", "CSS3"]
+  },
+  {
+    "title": "FastTrack Academy",
+    "description": "Plataforma educacional responsiva com interface moderna, desenvolvida para demonstrar integração de múltiplas seções e boas práticas de UX/UI.",
+    "url": "https://d-vart.github.io/FastTrackAcademy/",
+    "preview": "https://d-vart.github.io/FastTrackAcademy/",
+    "technologies": ["HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "title": "Landing Page | 03 ",
+    "description": "Projeto simples de landing page para uma startup fictícia de cibersegurança chamada Sentinela Cyber. Foi desenvolvido como um exemplo prático por um desenvolvedor júnior usando apenas HTML, CSS e JavaScript puros",
+    "url": "https://d-vart.github.io/LandingPage03/",
+    "preview": "https://d-vart.github.io/LandingPage03/",
+    "technologies": ["HTML5", "CSS3", "JavaScript"]
+  },
+   {
+    "title": "Landing Page | 04 ",
+    "description": "Este projeto é uma landing page de e-commerce criada como um programador júnior para treinar layout, CSS e navegação entre páginas",
+    "url": "https://d-vart.github.io/LandingPage04/",
+    "preview": "https://d-vart.github.io/LandingPage04/",
+    "technologies": ["HTML5", "CSS3", "JavaScript"]
   }
 ]
