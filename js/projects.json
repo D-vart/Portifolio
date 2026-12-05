@@ -1,51 +1,13 @@
 [
   {
-    "title": "Calculadora Responsiva",
-    "description": "Calculadora funcional desenvolvida com JavaScript puro, demonstrando lógica de programação e design responsivo.",
-    "url": "https://d-vart.github.io/Calculadora/",
-    "preview": "https://d-vart.github.io/Calculadora/",
-    "technologies": ["JavaScript", "HTML5", "CSS3"]
-  },
-  {
-    "title": "Sistema de Login Responsivo",
-    "description": "Interface de login moderna e responsiva, criada para praticar formulários, validação de campos e design acessível.",
-    "url": "https://d-vart.github.io/Login00/",
-    "preview": "https://d-vart.github.io/Login00/",
-    "technologies": ["HTML5", "CSS3", "Segurança"]
-  },
-   {
-    "title": "Landing Page | 01 ",
-    "description": "Este projeto consiste em uma landing page simples, moderna e responsiva, desenvolvida para demonstrar boas práticas de estruturação e estilização web.",
-    "url": "https://d-vart.github.io/LandingPage01/",
-    "preview": "https://d-vart.github.io/LandingPage01/",
-    "technologies": ["HTML", "CSS3"]
-  },
-  {
-    "title": "Landing Page | 02 ",
-    "description": "Este projeto consiste em uma landing page simples, moderna e responsiva, desenvolvida para demonstrar boas práticas de estruturação e estilização web.",
-    "url": "https://d-vart.github.io/LandingPage02/",
-    "preview": "https://d-vart.github.io/LandingPage02/",
-    "technologies": ["HTML", "CSS3"]
-  },
-  {
-    "title": "FastTrack Academy",
-    "description": "Plataforma educacional responsiva com interface moderna, desenvolvida para demonstrar integração de múltiplas seções e boas práticas de UX/UI.",
-    "url": "https://d-vart.github.io/FastTrackAcademy/",
-    "preview": "https://d-vart.github.io/FastTrackAcademy/",
-    "technologies": ["HTML5", "CSS3", "JavaScript"]
-  },
-  {
-    "title": "Landing Page | 03 ",
-    "description": "Projeto simples de landing page para uma startup fictícia de cibersegurança chamada Sentinela Cyber. Foi desenvolvido como um exemplo prático por um desenvolvedor júnior usando apenas HTML, CSS e JavaScript puros",
-    "url": "https://d-vart.github.io/LandingPage03/",
-    "preview": "https://d-vart.github.io/LandingPage03/",
-    "technologies": ["HTML5", "CSS3", "JavaScript"]
-  },
-   {
-    "title": "Landing Page | 04 ",
-    "description": "Este projeto é uma landing page de e-commerce criada como um programador júnior para treinar layout, CSS e navegação entre páginas",
-    "url": "https://d-vart.github.io/LandingPage04/",
-    "preview": "https://d-vart.github.io/LandingPage04/",
-    "technologies": ["HTML5", "CSS3", "JavaScript"]
+    "description": "Script em Python que lê logs de autenticação, conta falhas por IP e detecta tentativas de força bruta, gerando um relatório de triagem no estilo SOC Tier 1. Projeto de estudo com dados sintéticos, mapeado à técnica MITRE ATT&CK T1110.",
+    "preview": "",
+    "technologies": [
+      "Python",
+      "Segurança",
+      "MITRE ATT&CK"
+    ],
+    "title": "Analisador de Logs de Autenticação",
+    "url": "https://github.com/D-vart/analisador-log"
   }
 ]
